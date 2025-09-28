@@ -1,0 +1,23 @@
+----------------------------
+TERMINAL 1
+----------------------------
+
+pipenv shell
+
+python fastapi_obesity.py
+
+----------------------------
+TERMINAL 2
+----------------------------
+
+pipenv shell
+
+uvicorn fastapi_obesity:app --reload
+
+----------------------------
+TERMINAL 3
+----------------------------
+
+pipenv shell
+
+streamlit run streamlit_obesity.py
